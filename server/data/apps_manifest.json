@@ -1,0 +1,20 @@
+{
+  "calculator.exe": {
+    "name": "calculator.exe",
+    "version": 1,
+    "hash": "eb1ddecd66d9ab796c7e7570da4bdcaaa832c2e3d038d8339f92abfbda9a16f1",
+    "file_path": "calculator.exe"
+  },
+  "game.exe": {
+    "name": "game.exe",
+    "version": 1,
+    "hash": "d4ab2ce0d7a39c832914ab1c1545b574b3985ac331cab3916804a9a9c9ce9896",
+    "file_path": "game.exe"
+  },
+  "notes.exe": {
+    "name": "notes.exe",
+    "version": 1,
+    "hash": "e870ba8a3e8dc7d6958a234a7e5b0198a2e9a8094b680b299daf6d81685e0515",
+    "file_path": "notes.exe"
+  }
+}
